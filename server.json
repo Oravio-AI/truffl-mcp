@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Oravio-AI/truffl",
+  "title": "Truffl",
+  "description": "Build and test voice agents, configure campaigns, investigate calls and review workspace billing.",
+  "version": "1.0.0",
+  "websiteUrl": "https://build.trufflinnovations.in/docs/mcp",
+  "icons": [
+    {
+      "src": "https://build.trufflinnovations.in/truffl-mark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://build.trufflinnovations.in/api/mcp/truffl"
+    }
+  ]
+}
